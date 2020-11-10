@@ -27,7 +27,7 @@ var apiGraphqlCmd = &cobra.Command{
 	RunE: func(cmd *cobra.Command, args []string) error {
 		SetupLogger(viper.GetBool("global-debug"))
 
-		server := graphql.NewServer("/Users/cbillett/devel/dfuse/go/solana-go/api/graphql/schema.graphql", ":9000")
+		server := graphql.NewServer("/Users/cbillett/devel/dfuse/go/solana-go/api/graphql/schema.graphql", ":8080")
 		zlog.Info("serving ...")
 		return server.Launch()
 
